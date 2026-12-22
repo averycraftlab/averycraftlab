@@ -19,7 +19,7 @@ Small, sharp open-source tools that make developer work look studio-made — dem
 macOS window chrome, animated cursor and click ripples, smooth zoom-on-action, caption pills, GIF + MP4 + poster output. Ships as a CLI, a GitHub Action and an Agent Skill.
 
 ```bash
-npx readme-film
+npx -y github:averycraftlab/readme-film
 npx skills add averycraftlab/readme-film
 ```
 
@@ -36,7 +36,7 @@ npx skills add averycraftlab/readme-film
 Six art-directed themes — swiss-grid, obsidian-linear, paper-editorial, terminal-noir, bauhaus-signal, glass-atelier — and five sizes from 1280×640 GitHub social previews to 4:5 release posters. CLI + Agent Skill.
 
 ```bash
-npx og-atelier
+npx -y github:averycraftlab/og-atelier
 npx skills add averycraftlab/og-atelier
 ```
 
