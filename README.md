@@ -16,14 +16,14 @@ Small, sharp open-source tools that make developer work look studio-made — dem
 
 [![readme-film demo](https://raw.githubusercontent.com/averycraftlab/readme-film/main/docs/assets/demo.gif)](https://github.com/averycraftlab/readme-film)
 
-macOS window chrome, animated cursor and click ripples, smooth zoom-on-action, caption pills, GIF + MP4 + poster output. Ships as a CLI, a GitHub Action and an Agent Skill.
+Screen Studio-grade auto-zoom & feathered focus spotlight, dual-theme light/dark `<picture>` recording, macOS/mobile bezels, keystroke HUD, GIF + MP4 + WebM + 2x poster. Ships as a CLI, a drop-in GitHub Action (`uses: averycraftlab/readme-film@v1`), and an Agent Skill.
 
 ```bash
 npx -y github:averycraftlab/readme-film
 npx skills add averycraftlab/readme-film
 ```
 
-[Repository](https://github.com/averycraftlab/readme-film) · [Showcase](https://averycraftlab.github.io/readme-film/) · [Release v0.1.0](https://github.com/averycraftlab/readme-film/releases/tag/v0.1.0)
+[Repository](https://github.com/averycraftlab/readme-film) · [Showcase](https://averycraftlab.github.io/readme-film/) · [Release v0.3.0](https://github.com/averycraftlab/readme-film/releases/tag/v0.3.0)
 
 ---
 
