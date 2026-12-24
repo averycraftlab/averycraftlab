@@ -10,6 +10,22 @@ Small, sharp open-source tools that make developer work look studio-made — dem
 
 ---
 
+## craft-spots
+
+**An agent skill that draws animated UI spot illustrations in one consistent style — plus 102 open-source empty states & feature spots.**
+
+[![craft-spots animated hero grid](https://raw.githubusercontent.com/averycraftlab/craft-spots/main/assets/hero-grid.gif)](https://github.com/averycraftlab/craft-spots)
+
+102 animated UI spot illustrations across 10 categories (Empty States, AI & Agents, Search, Errors, Success, Security, Files, Team, Analytics, Developer). Single-accent Light & Dark derivation, headless-Chrome quantitative visual self-check Agent Skill (`SKILL.md` + `PROMPT.md` + `scripts/check.mjs`), plus React, Vue, Svelte, Web Components & static SVGs.
+
+```bash
+npx skills add averycraftlab/craft-spots
+```
+
+[Repository](https://github.com/averycraftlab/craft-spots) · [Live Gallery](https://averycraftlab.github.io/craft-spots/) · [Release v0.1.0](https://github.com/averycraftlab/craft-spots/releases/tag/v0.1.0)
+
+---
+
 ## readme-film
 
 **Turn any app or CLI into a 15-second studio README demo in one command.**
