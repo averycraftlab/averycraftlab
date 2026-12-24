@@ -23,7 +23,7 @@ npx -y github:averycraftlab/readme-film
 npx skills add averycraftlab/readme-film
 ```
 
-[Repository](https://github.com/averycraftlab/readme-film) · [Showcase](https://averycraftlab.github.io/readme-film/) · [Release v0.3.1](https://github.com/averycraftlab/readme-film/releases/tag/v0.3.1)
+[Repository](https://github.com/averycraftlab/readme-film) · [Showcase](https://averycraftlab.github.io/readme-film/) · [Release v0.4.0](https://github.com/averycraftlab/readme-film/releases/tag/v0.4.0)
 
 ---
 
