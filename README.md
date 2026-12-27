@@ -16,6 +16,8 @@ Small, sharp open-source tools that make developer work look studio-made — dem
 
 [![craft-spots animated hero grid](https://raw.githubusercontent.com/averycraftlab/craft-spots/main/assets/hero-grid.gif)](https://github.com/averycraftlab/craft-spots)
 
+[![craft-spots six SVG-native styles: SaaS Lo-Fi Duotone, Notion Ink, Linear Micro-UI, Isometric Vector, Anthropic Warm, Monochrome Glass](https://raw.githubusercontent.com/averycraftlab/craft-spots/main/assets/style-showcase.png)](https://github.com/averycraftlab/craft-spots)
+
 108 animated UI spot illustrations × 6 SVG-native styles (SaaS Lo-Fi Duotone, Notion Ink, Linear Micro-UI, Isometric Vector, Anthropic Warm, Monochrome Glass) across 10 categories (Empty States, AI & Agents, Search, Errors, Success, Security, Files, Team, Analytics, Developer). Single-accent Light & Dark derivation, headless-Chrome quantitative visual self-check Agent Skill (`SKILL.md` + `PROMPT.md` + `scripts/check.mjs`), plus React, Vue, Svelte, Web Components & static SVGs.
 
 ```bash
