@@ -12,17 +12,17 @@ Small, sharp open-source tools that make developer work look studio-made — dem
 
 ## craft-spots
 
-**An agent skill that draws animated UI spot illustrations in 4 switchable studio styles — 108 spots × 4 styles = 432 animated empty states & feature spots.**
+**An agent skill that draws animated UI spot illustrations in 6 SVG-native big-tech styles — 108 spots × 6 styles = 648 animated empty states & feature spots.**
 
 [![craft-spots animated hero grid](https://raw.githubusercontent.com/averycraftlab/craft-spots/main/assets/hero-grid.gif)](https://github.com/averycraftlab/craft-spots)
 
-108 animated UI spot illustrations × 4 switchable styles (Layered, Duotone, Glass, Editorial) across 10 categories (Empty States, AI & Agents, Search, Errors, Success, Security, Files, Team, Analytics, Developer). Single-accent Light & Dark derivation, headless-Chrome quantitative visual self-check Agent Skill (`SKILL.md` + `PROMPT.md` + `scripts/check.mjs`), plus React, Vue, Svelte, Web Components & static SVGs.
+108 animated UI spot illustrations × 6 SVG-native styles (SaaS Lo-Fi Duotone, Notion Ink, Linear Micro-UI, Isometric Vector, Anthropic Warm, Monochrome Glass) across 10 categories (Empty States, AI & Agents, Search, Errors, Success, Security, Files, Team, Analytics, Developer). Single-accent Light & Dark derivation, headless-Chrome quantitative visual self-check Agent Skill (`SKILL.md` + `PROMPT.md` + `scripts/check.mjs`), plus React, Vue, Svelte, Web Components & static SVGs.
 
 ```bash
 npx skills add averycraftlab/craft-spots
 ```
 
-[Repository](https://github.com/averycraftlab/craft-spots) · [Live Gallery](https://averycraftlab.github.io/craft-spots/) · [Release v0.2.0](https://github.com/averycraftlab/craft-spots/releases/tag/v0.2.0)
+[Repository](https://github.com/averycraftlab/craft-spots) · [Live Gallery](https://averycraftlab.github.io/craft-spots/) · [Release v0.4.0](https://github.com/averycraftlab/craft-spots/releases/tag/v0.4.0)
 
 ---
 
